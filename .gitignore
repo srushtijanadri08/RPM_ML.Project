@@ -1,0 +1,19 @@
+# R
+.RData
+.Rhistory
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large intermediate splits (optional - uncomment if you don't want to track these)
+# ml/models/X_train.pkl
+# ml/models/X_test.pkl
+# ml/models/y_train.pkl
+# ml/models/y_test.pkl
